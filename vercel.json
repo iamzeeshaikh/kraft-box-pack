@@ -141,6 +141,16 @@
       "source": "/product/Kraft-Diffuser-Boxes/",
       "destination": "/product/kraft-diffuser-boxes/",
       "statusCode": 301
+    },
+    {
+      "source": "/product/Kraft-Candle-Sleeve-Boxes/",
+      "destination": "/product/kraft-candle-sleeve-boxes/",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-category/Kraft-Apparel-Boxes/",
+      "destination": "/product-category/kraft-apparel-boxes/",
+      "statusCode": 301
     }
   ],
   "headers": [
