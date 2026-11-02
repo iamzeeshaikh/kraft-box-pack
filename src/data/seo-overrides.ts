@@ -103,7 +103,7 @@ export const SEO_OVERRIDES: Record<string, SeoOverride> = {
   '/product/kraft-candle-boxes/': {
     title: 'Custom Kraft Candle Boxes Wholesale | Kraft Box Pack',
     description:
-      'Kraft candle boxes sized to jar or tin diameter, in rigid or folding builds with custom print. Free design help and quoting.',
+      'Custom kraft candle boxes wholesale, sized to jar or tin diameter in rigid or folding builds with custom print. Free design help.',
   },
   '/product/kraft-paper-gift-boxes/': {
     title: 'Custom Kraft Paper Gift Boxes Wholesale | Kraft Box Pack',

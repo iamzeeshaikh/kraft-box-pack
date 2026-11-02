@@ -39,6 +39,10 @@ export interface ProductContent {
    */
   intro: string
 
+  /** Optional H1 when the page's main query differs from the product name. The
+      name itself stays unchanged for schema, breadcrumbs and the Merchant feed. */
+  h1?: string
+
   /**
    * Body sections. The number and the subject vary by product — a fragile
    * item earns a protection section, a regulated one earns a panel-space

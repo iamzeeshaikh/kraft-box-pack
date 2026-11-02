@@ -79,7 +79,7 @@ const pageSchema = [
     <div class="product__secure"><TrustBadges variant="secure" /></div>
 
     <div class="product__intro">
-      <h1>{product.name}</h1>
+      <h1>{written?.h1 ?? product.name}</h1>
       {intro && <div class="product__short prose" set:html={intro} />}
       {Number.isFinite(startPrice) && (
         <p class="product__price">

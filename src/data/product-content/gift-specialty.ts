@@ -194,6 +194,7 @@ export const giftSpecialtyContent: ProductContentMap = {
   },
 
   'kraft-candle-boxes': {
+    h1: 'Custom Kraft Candle Boxes',
     intro:
       'A candle box goes around a glass jar or a tin. The vessel is heavy for its size and the pack is bought largely as a gift.',
     sections: [
@@ -216,6 +217,22 @@ export const giftSpecialtyContent: ProductContentMap = {
           'Candle vessels vary far more in diameter than in height across a range, so a carton sized to one jar rarely fits the next. Where a brand runs several vessel sizes, two or three dielines sharing board and print usually cover them.',
         ],
       },
+      {
+        h2: 'Ordering custom kraft candle boxes wholesale',
+        body: [
+          'Most wholesale candle orders are not one box but a family of them. A maker with eight scents in two jar sizes needs sixteen finished SKUs, and printing sixteen separate cartons is rarely the cheapest way to get there. The usual answer is one printed design per vessel size with the scent named on a small label or a printed band, so the carton run stays long and the price per box stays low.',
+          'Plan the first order around your slowest seller, not your fastest. Kraft cartons ship flat and store in very little space, so ordering a season of boxes for every size at once costs less per unit than topping up one size at a time, and the dieline, board and print stay on file for the reorder. Brands that also sell through gift shops often add a shelf-ready tray for the counter, and <a href="/product/kraft-display-boxes/">kraft display boxes for retail counters</a> can be printed to match the candle cartons in the same run.',
+        ],
+        list: {
+          title: 'What a wholesale candle box quote needs',
+          items: [
+            'The vessel type and its widest diameter, height and filled weight for each size',
+            'How many scents or SKUs share each size, and whether the scent is printed or labeled',
+            'Quantity per size for the first order and a rough yearly total',
+            'Closure style, any insert or collar, and the finish such as foil or deboss',
+          ],
+        },
+      },
     ],
     link: {
       lead: 'For a printed band around the jar rather than a full carton, ',
@@ -234,6 +251,8 @@ export const giftSpecialtyContent: ProductContentMap = {
       { question: 'What finishes suit candle packaging?', answer: '<p>Foil and deboss on kraft. The category positions on natural and considered, which full-color coverage tends to work against.</p>' },
       { question: 'Do these ship flat?', answer: '<p>Folding cartons do. Rigid candle boxes ship assembled, which matters on freight because the format is bulky for its weight.</p>' },
       { question: 'Are safety warnings required on the box?', answer: '<p>Candle safety copy is generally expected. Plan the panel around it rather than fitting it in afterwards.</p>' },
+      { question: 'Can I order custom kraft candle boxes wholesale for several scents at once?', answer: '<p>Yes. The common approach is one printed carton per vessel size, with the scent shown on a label or a printed band. That keeps each print run long, which keeps the unit price down, while every scent still gets its own finished box.</p>' },
+      { question: 'How should I plan a bulk candle box reorder?', answer: '<p>Order a full season for every vessel size together rather than one size at a time. Flat kraft cartons take little storage space, and the dieline and artwork stay on file, so a reorder only needs the quantities and any scent changes.</p>' },
     ],
   },
 
