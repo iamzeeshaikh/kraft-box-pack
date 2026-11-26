@@ -275,10 +275,15 @@ export const POST: APIRoute = async ({ request, clientAddress }) => {
     // matches on. A visitor on a cached copy of the old script still sends a
     // bare path, so it is made absolute here as well — the site knows its own
     // address and the browser should never have been the only source of it.
-    attribution.landingPage && `Page URL: ${
-      attribution.landingPage.startsWith('http')
-        ? attribution.landingPage
-        : `https://kraftboxpack.com${attribution.landingPage.startsWith('/') ? '' : '/'}${attribution.landingPage}`
+    // Always written, even when the request names no page (a script posting
+    // straight to this endpoint, 25 Nov 2026): without the line ZeeOps cannot
+    // tell which site the mail is from and passes over it.
+    `Page URL: ${
+      !attribution.landingPage
+        ? 'https://kraftboxpack.com/'
+        : attribution.landingPage.startsWith('http')
+          ? attribution.landingPage
+          : `https://kraftboxpack.com${attribution.landingPage.startsWith('/') ? '' : '/'}${attribution.landingPage}`
     }`,
     attribution.referrer && `Referrer: ${attribution.referrer}`,
     attribution.utm && `Campaign: ${attribution.utm}`,
