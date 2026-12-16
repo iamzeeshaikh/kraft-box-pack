@@ -61,7 +61,31 @@ export const packagingBoxesContent: ProductContentMap = {
   'kraft-drawer-boxes': {
     intro:
       'A drawer box is a sleeve with a tray that slides out. The slide is the whole experience, and it is decided by a tolerance measured in fractions of a millimeter.',
+    h1: 'Custom Kraft Drawer Boxes',
     sections: [
+      {
+        h2: 'Cardboard drawer boxes: picking the build',
+        body: [
+          'Most drawer box packaging we make falls into one of three builds, and the right one depends on how often the tray will be pulled and how the box travels. A single-use subscription pack and a box that sits on a shop counter for months need different board.',
+          'If you want the construction explained step by step, our guide to <a href="/blog/drawer-box-packaging-how-sleeve-and-tray-work/">how the sleeve and tray work</a> walks through each part before you brief a size.',
+        ],
+        table: {
+          caption: 'Kraft drawer box builds compared',
+          head: ['Build', 'Board', 'Ships', 'Best for'],
+          rows: [
+            ['Folding kraft drawer', 'Single kraft paperboard, sleeve and tray', 'Flat, assembled by you', 'Single-use packs, mailing kits, event favors'],
+            ['Corrugated drawer', 'E or B flute kraft corrugated', 'Flat', 'Heavier contents, storage, items that travel by courier'],
+            ['Rigid drawer', 'Greyboard wrapped in kraft paper', 'Assembled', 'Boxes opened again and again: jewelry, tools, keepsakes'],
+          ],
+        },
+      },
+      {
+        h2: 'Ordering drawer boxes in bulk',
+        body: [
+          'For a bulk run we size from the contents out: send the item, plus any insert that will sit in the tray, and we set the tray depth and the sleeve allowance from that. A plain kraft drawer box needs no artwork at all, which keeps a first order simple.',
+          'Ask for one sample of each build you are weighing. Handling a folding tray next to a rigid one settles the choice faster than any spec sheet, and the slide is the part your customer will judge first.',
+        ],
+      },
       {
         h2: 'The slide is the product',
         body: [
@@ -98,6 +122,8 @@ export const packagingBoxesContent: ProductContentMap = {
       { question: 'Do drawer boxes ship flat?', answer: '<p>Folding versions do. Rigid drawer boxes ship assembled, which takes noticeably more freight volume.</p>' },
       { question: 'Can I put a window in the sleeve?', answer: '<p>Yes, though it weakens the sleeve that has to hold the tray square. The board usually steps up to compensate.</p>' },
       { question: 'How do I stop contents moving in the tray?', answer: '<p>A fitted insert. Contents that shift make a noise as the tray slides, which undercuts the impression the format is bought for.</p>' },
+      { question: 'Is a cardboard drawer box the same as a kraft drawer box?', answer: '<p>Kraft describes the brown, unbleached surface; cardboard covers the board underneath, which can be paperboard, corrugated or rigid greyboard. A kraft drawer box can be any of the three.</p>' },
+      { question: 'Can I order plain drawer boxes with no print?', answer: '<p>Yes. A plain kraft drawer box needs no artwork, and many buyers add a sticker or a stamped logo later instead of printing the sleeve.</p>' },
       { question: 'Are recycled boards available?', answer: '<p>Yes for both components. On rigid constructions the core and the wrap can both be recycled stock.</p>' },
     ],
   },

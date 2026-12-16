@@ -71,9 +71,9 @@ export const SEO_OVERRIDES: Record<string, SeoOverride> = {
       'Rigid kraft round boxes in custom diameters and depths for candles, gifts and cosmetics. Free design help and wholesale pricing.',
   },
   '/product/kraft-drawer-boxes/': {
-    title: 'Custom Kraft Drawer Boxes Wholesale | Kraft Box Pack',
+    title: 'Kraft & Cardboard Drawer Boxes Wholesale | Kraft Box Pack',
     description:
-      'Sliding kraft drawer boxes with a rigid sleeve and tray, sized to your product. Custom print, free dieline and wholesale pricing.',
+      'Kraft and cardboard drawer boxes with a slide-out tray for retail, storage and mail kits. Plain or printed, rigid or folding.',
   },
   '/product/kraft-food-boxes/': {
     title: 'Custom Kraft Food Boxes Wholesale | Kraft Box Pack',
