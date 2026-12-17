@@ -1,0 +1,78 @@
+---
+/**
+ * Kraft box styles compared (added 2026-12-17).
+ *
+ * The page named its structures only as chips in "What you actually get to
+ * choose". Buyers comparing wholesale suppliers want the style, the board it
+ * normally uses and what it is for, side by side. Board figures follow
+ * MATERIAL_SPECS; nothing here is a price or a stock list.
+ */
+import { STYLE_REFERENCE } from '../../data/home-content'
+---
+
+<section class="section styles" aria-labelledby="styles-heading">
+  <div class="wrap">
+    <div class="section__head" data-reveal>
+      <h2 id="styles-heading">Kraft box styles and the board each one uses</h2>
+      <p>
+        Eight structures cover most custom kraft box orders. The style follows
+        how the box is opened and how it travels; the board follows the weight
+        inside it.
+      </p>
+    </div>
+
+    <div class="table-scroll styles__scroll" data-reveal>
+      <table class="spec-table">
+        <caption class="visually-hidden">
+          Kraft box styles, the board each usually uses, how it ships and what it is used for
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Style</th>
+            <th scope="col">Usual board</th>
+            <th scope="col">Ships</th>
+            <th scope="col">Used for</th>
+          </tr>
+        </thead>
+        <tbody>
+          {STYLE_REFERENCE.map((r) => (
+            <tr>
+              <th scope="row">{r.style}</th>
+              <td>{r.board}</td>
+              <td>{r.ships}</td>
+              <td>{r.usedFor}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="styles__notes" data-reveal>
+      <p>
+        Every style is cut to your product on a new dieline, ordered from 100
+        pieces, and produced in 8-10 business days after proof approval. Plain
+        kraft needs no artwork; printed kraft boxes usually carry one or two
+        dark inks or white ink on the brown board, with full color reserved for
+        white kraft. To see each structure made up, browse{' '}
+        <a href="/products/">every kraft box style in the catalog</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .styles__scroll {
+    margin-top: clamp(1.25rem, 1rem + 1vw, 2rem);
+    background: #fff;
+  }
+
+  .styles__notes {
+    margin: clamp(1.25rem, 1rem + 1vw, 2rem) auto 0;
+    max-width: 72ch;
+  }
+
+  .styles__notes p {
+    color: var(--ink-soft);
+    margin-bottom: 0;
+  }
+</style>

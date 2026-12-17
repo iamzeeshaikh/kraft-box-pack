@@ -127,4 +127,4 @@ Material choice compresses into a short decision path once the vocabulary is cle
 5. Decide the face, natural brown, bleached, or clay-coated for print.
 6. Confirm recycled content against your brand's public claims.
 
-The [full Kraft Box Pack catalog](/) maps these choices across ready formats, which shortens the search considerably. Most buyers land within two sample rounds once the decision path is followed in order. Send us your product details and expected volumes for a written quote. We will match the right kraft paper box material to your product, with samples for your own testing before any commitment.
+The [full Kraft Box Pack catalog](/) maps these choices across ready formats, which shortens the search considerably. Most buyers land within two sample rounds once the decision path is followed in order. Send us your product details and expected volumes for a custom quote. We will match the right kraft paper box material to your product, with samples for your own testing before any commitment.

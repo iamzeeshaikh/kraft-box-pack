@@ -161,15 +161,15 @@ export const HOME_FAQS: HomeFaq[] = [
   },
   {
     question: 'Do you help with artwork?',
-    answer: '<p>Yes, and it is included. We can build packaging artwork from a logo and brand direction, or adapt existing artwork onto a new dieline. Our team also checks every file before a proof is issued, whoever created it.</p>',
+    answer: '<p>Artwork help is included at no charge. We can build packaging artwork from a logo and brand direction, or adapt existing artwork onto a new dieline. Our team also checks every file before a proof is issued, whoever created it.</p>',
   },
   {
     question: 'Can I see a sample before ordering?',
-    answer: '<p>Yes. A plain structural sample answers whether the product fits and the box closes properly; a printed prototype answers color and finish. They answer different questions, so tell us which one you need.</p>',
+    answer: '<p>Samples are available. A plain structural sample answers whether the product fits and the box closes properly; a printed prototype answers color and finish. They answer different questions, so tell us which one you need.</p>',
   },
   {
     question: 'Do you ship nationwide?',
-    answer: '<p>Yes, across all fifty states, with free shipping. Tell us at quoting if your delivery point cannot accept a pallet and we will break the consignment into cartons instead.</p>',
+    answer: '<p>We ship across all fifty states, with free shipping. Tell us at quoting if your delivery point cannot accept a pallet and we will break the consignment into cartons instead.</p>',
   },
   {
     question: 'Which material should I choose?',
@@ -218,12 +218,12 @@ export const HOME_FAQS: HomeFaq[] = [
   {
     question: 'Do you supply kraft boxes wholesale?',
     answer:
-      '<p>Yes — all pricing is wholesale from the 100-piece minimum upward. There is no separate retail tier; a smaller first order simply spreads the setup cost across fewer units.</p>',
+      '<p>All pricing is wholesale from the 100-piece minimum upward. There is no separate retail tier; a smaller first order simply spreads the setup cost across fewer units.</p>',
   },
   {
     question: 'Can white ink be printed on brown kraft?',
     answer:
-      '<p>Yes. White is the most useful ink on unbleached kraft, either on its own for a clean minimal mark, or as an underbase beneath CMYK so the colors above it read true rather than shifting warm against the brown ground.</p>',
+      '<p>White ink prints well on brown kraft, and it is the most useful ink on unbleached kraft, either on its own for a clean minimal mark, or as an underbase beneath CMYK so the colors above it read true rather than shifting warm against the brown ground.</p>',
   },
   {
     question: 'Are kraft boxes sometimes called craft boxes?',
@@ -238,6 +238,16 @@ export const HOME_FAQS: HomeFaq[] = [
     question: 'Are kraft boxes suitable for food products?',
     answer:
       '<p>They can be, when specified for it. Boxes for direct food contact need board and inks suited to that use, and grease resistance where the product requires it. Tell us at quoting whether the box touches the product directly.</p>',
+  },
+  {
+    question: 'Can I order plain kraft boxes with no printing?',
+    answer:
+      '<p>Plain kraft boxes are available in every style at the same 100-piece minimum. With no artwork there is no proof round, so they are the quickest order to place, and a logo sticker, stamp or printed sleeve can be added later.</p>',
+  },
+  {
+    question: 'How are printed kraft boxes made?',
+    answer:
+      '<p>The artwork is printed on the brown board by digital, offset or flexo, depending on run length, and white ink can go underneath colors so they stay bright. Dark inks and one or two-color designs read best on natural kraft; full-color photos suit white kraft board.</p>',
   },
 ]
 
@@ -391,4 +401,31 @@ export const PRINT_METHODS: PrintMethod[] = [
     bestFor: 'Bold single-color work, unusual substrates',
     color: 'Spot colors',
   },
+]
+
+/* ------------------------------------------------------------------------
+   Box styles (added 2026-12-17)
+   ------------------------------------------------------------------------
+   The page lost "kraft boxes wholesale", "custom kraft boxes" and "printed
+   kraft boxes" (positions ~25 to ~60, Oct-Nov vs Nov-Dec 2026 GSC). Buyers
+   on those queries compare styles first; the page named structures only as
+   chips. Board figures match MATERIAL_SPECS above.
+   ------------------------------------------------------------------------ */
+
+export interface StyleRow {
+  style: string
+  board: string
+  ships: string
+  usedFor: string
+}
+
+export const STYLE_REFERENCE: StyleRow[] = [
+  { style: 'Mailer box (roll end tuck front)', board: 'E or B flute corrugated', ships: 'Flat', usedFor: 'E-commerce orders, subscription kits, apparel' },
+  { style: 'Tuck end carton', board: '16–24pt kraft paperboard', ships: 'Flat', usedFor: 'Cosmetics, soap, supplements, small retail goods' },
+  { style: 'Lid and base (two-piece)', board: 'Paperboard or rigid greyboard', ships: 'Flat or assembled', usedFor: 'Gifts, shoes, jewelry, apparel' },
+  { style: 'Drawer and sleeve', board: 'Paperboard, E flute or rigid', ships: 'Flat or assembled', usedFor: 'Presentation packs, jewelry, tea, candles' },
+  { style: 'Shipping carton (slotted)', board: 'B, C or BC flute corrugated', ships: 'Flat', usedFor: 'Outer cartons, bulk and palletized freight' },
+  { style: 'Gable or handle box', board: 'Kraft paperboard', ships: 'Flat', usedFor: 'Bakery, catering, favors, small gift sets' },
+  { style: 'Window box', board: '20–24pt paperboard with film', ships: 'Flat', usedFor: 'Bakery, confectionery, retail display' },
+  { style: 'Pillow box', board: '12–18pt kraft paperboard', ships: 'Flat', usedFor: 'Favors, jewelry, gift cards, small accessories' },
 ]

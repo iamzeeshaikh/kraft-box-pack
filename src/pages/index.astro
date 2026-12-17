@@ -5,6 +5,7 @@ import FeatureStrip from '../components/home/FeatureStrip.astro';
 import Industries from '../components/home/Industries.astro';
 import Customization from '../components/home/Customization.astro';
 import SizeGuide from '../components/home/SizeGuide.astro';
+import StyleGuide from '../components/home/StyleGuide.astro';
 import Pricing from '../components/home/Pricing.astro';
 import Process from '../components/home/Process.astro';
 import FaqAccordion from '../components/product/FaqAccordion.astro';
@@ -104,7 +105,7 @@ const pageSchema = [
         <p class="hero__lead">
           Wholesale kraft box packaging for US brands — cut to your dimensions
           rather than picked from fixed stock sizes. Free design assistance,
-          100-piece minimum, and a written quote within one business day.
+          100-piece minimum, and a custom quote within one business day.
         </p>
 
         <ul class="hero__collage" role="list">
@@ -159,6 +160,8 @@ const pageSchema = [
 
   <SizeGuide />
 
+  <StyleGuide />
+
   <Industries />
 
   <Customization />
@@ -187,7 +190,7 @@ const pageSchema = [
 
   <QuoteBand
     heading="Tell us what you are packing"
-    body="Send your dimensions, quantity and artwork. You get a board grade, a structure, a print method and a written price — usually within one business day."
+    body="Send your dimensions, quantity and artwork. You get a board grade, a structure, a print method and a custom quote — usually within one business day."
   />
 </BaseLayout>
 

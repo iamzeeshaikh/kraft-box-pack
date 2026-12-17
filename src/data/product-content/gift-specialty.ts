@@ -32,6 +32,32 @@ export const giftSpecialtyContent: ProductContentMap = {
           'The lid comes off and the contents are seen in that instant. Anything that has shifted in transit is what registers first. A fitted insert holds the arrangement, and on a gift box it does more for perceived value than the outer finish.',
         ],
       },
+      {
+        h2: 'Gift box with lid sizes buyers order most',
+        body: [
+          'Lidded gift boxes are cut to the contents, but most wholesale orders sit near the reference sizes below. Small boxes go to favors and jewelry; the larger flat formats suit folded apparel and gift sets.',
+          'When the lid needs to come off in one clean motion, the fit is set on the drawing, and a large lid on a flat box is the size most likely to bow. Sizing for the larger formats is covered in our <a href="/product/large-kraft-gift-boxes/">large kraft gift boxes</a> range.',
+        ],
+        table: {
+          caption: 'Reference sizes for kraft gift boxes with lids',
+          head: ['Size', 'Typical contents', 'Usual board'],
+          rows: [
+            ['3 × 3 × 2 in', 'Favors, candles, small jewelry', 'Folding paperboard'],
+            ['4 × 4 × 2 in', 'Soap, jewelry sets, chocolates', 'Folding paperboard'],
+            ['6 × 6 × 3 in', 'Mugs, skincare, small gift sets', 'Paperboard or rigid'],
+            ['8 × 8 × 4 in', 'Gift sets, bakery items', 'Rigid or E flute'],
+            ['10 × 10 × 4 in', 'Hampers, subscription items', 'Rigid or E flute'],
+            ['14 × 10 × 4 in', 'Folded apparel, homeware', 'Rigid or E flute'],
+          ],
+        },
+      },
+      {
+        h2: 'Ordering lidded gift boxes wholesale',
+        body: [
+          'A two-piece box is two components, so the lid and the base can run on different stocks or colors at no extra setup. Plain kraft lids and bases need no artwork; a logo foil-stamped or printed on the lid is the most common single upgrade.',
+          'Orders start at 100 boxes. Production runs 8-10 business days after proof approval, rigid builds ship assembled and folding builds ship flat, with the same terms as our <a href="/">wholesale kraft boxes</a>.',
+        ],
+      },
     ],
     link: {
       lead: 'For the sliding-tray alternative where the reveal is horizontal rather than vertical, ',
@@ -44,12 +70,14 @@ export const giftSpecialtyContent: ProductContentMap = {
       { question: 'How deep should the lid be?', answer: '<p>An appearance decision rather than a structural one. A shallow lid shows more of the printed base; a deep lid covers most of the box and reads as more substantial.</p>' },
       { question: 'Do I need an insert?', answer: '<p>If the contents can move, yes. The lid comes off and the contents are seen in that instant, so anything that has shifted in transit is the first thing registered.</p>' },
       { question: 'Rigid or folding?', answer: '<p>Rigid holds its fit better over repeated opening and feels heavier. Folding ships flat and costs considerably less. The deciding question is whether the box gets kept.</p>' },
-      { question: 'Can the lid and base be different colors?', answer: '<p>Yes, and it is a straightforward way to add contrast without a second finish, since they are separate components that can run on different stocks.</p>' },
-      { question: 'Can a window go in the lid?', answer: '<p>Yes, at the cost of stiffness in the panel that has to hold its shape when lifted. The board usually steps up a grade to compensate.</p>' },
+      { question: 'Can the lid and base be different colors?', answer: '<p>They can, and it is a straightforward way to add contrast without a second finish, since they are separate components that can run on different stocks.</p>' },
+      { question: 'Can a window go in the lid?', answer: '<p>A lid window is possible, at the cost of stiffness in the panel that has to hold its shape when lifted. The board usually steps up a grade to compensate.</p>' },
       { question: 'What sizes do you produce?', answer: '<p>Cut to your contents rather than picked from a stock list. Send what goes in, including anything like tissue or a card that adds height.</p>' },
       { question: 'Do these ship flat?', answer: '<p>Folding versions do. Rigid two-piece boxes ship assembled and nested where the design allows, which still takes more freight volume.</p>' },
       { question: 'Which finishes suit this format?', answer: '<p>Foil and deboss both read well on kraft and each is a single pass. Interior print or a colored lining often does more than either.</p>' },
       { question: 'Can these be posted directly?', answer: '<p>Inside a plain outer. A presentation box posted alone arrives with scuffed corners and a courier label across the lid.</p>' },
+      { question: 'What is the smallest gift box with a lid you make?', answer: '<p>Small two-piece boxes around 2 × 2 inches are common for rings and favors. Below that the lid fit becomes very sensitive, so a structural sample before the run is worth asking for.</p>' },
+      { question: 'Can I order decorative gift boxes with lids in bulk?', answer: '<p>Bulk orders start at 100 boxes, with foil, deboss, colored lids or interior print added as single steps. Each finish is a separate pass, so we quote each one individually.</p>' },
     ],
   },
 
@@ -75,6 +103,31 @@ export const giftSpecialtyContent: ProductContentMap = {
           'A tuck end is the default. A ribbon pull reads as more considered but is hand-finished, so it adds labor per unit at volume. A magnetic closure is the premium option and pushes the format toward rigid economics.',
         ],
       },
+      {
+        h2: 'Kraft paper gift box styles compared',
+        body: [
+          'A kraft paper gift box can be built five common ways, each with a different opening and a different cost at the packing bench. One-piece tuck-top boxes are the most economical and ship flat; two-piece and handle styles cost more but present better.',
+          'Colored or tinted kraft changes the look without a print pass at all, which is how <a href="/product/colored-kraft-paper/">colored kraft paper</a> stock is often used for seasonal or brand-color ranges.',
+        ],
+        table: {
+          caption: 'Kraft paper gift box styles',
+          head: ['Style', 'Opening', 'Ships', 'Common sizes'],
+          rows: [
+            ['One-piece tuck top', 'Tuck flap lid', 'Flat', '3 × 3 × 3 in to 8 × 6 × 3 in'],
+            ['Two-piece lid and base', 'Lift-off lid', 'Flat or nested', '4 × 4 × 2 in to 10 × 10 × 4 in'],
+            ['Gable with handle', 'Interlocking handle top', 'Flat', '4 × 4 × 6 in to 8 × 5 × 8 in'],
+            ['Pillow', 'Curved end flaps', 'Flat', '3 × 2 in to 8 × 4 in faces'],
+            ['Mug box', 'Tuck end', 'Flat', 'Roughly 5 × 4 × 4.5 in for an 11 oz mug'],
+          ],
+        },
+      },
+      {
+        h2: 'Ordering kraft paper gift boxes wholesale',
+        body: [
+          'Plain kraft paper gift boxes need no artwork and are the fastest order. A single-color logo or white ink on brown board is the usual upgrade, and a ribbon or a printed sticker can close the box instead of a printed lid.',
+          'Orders start at 100 boxes and production runs 8-10 business days after proof approval. Boxes ship flat with free shipping inside the US, the same terms as every other format in our <a href="/">custom kraft boxes</a> range.',
+        ],
+      },
     ],
     link: {
       lead: 'Where the box needs to survive being kept and reused, ',
@@ -86,13 +139,15 @@ export const giftSpecialtyContent: ProductContentMap = {
       { question: 'Do I need a rigid box for gifting?', answer: '<p>Not usually. A folding carton with a clean die-cut, a good board and one restrained finish reads far better than a cheap rigid box, at a fraction of the cost and freight. Rigid earns its place where the box is kept.</p>' },
       { question: 'Should I add a laminate?', answer: '<p>On kraft it usually works against the look you chose the stock for, and it removes the pack from the paper recycling stream. An aqueous varnish gives protection without either cost.</p>' },
       { question: 'What closure should I choose?', answer: '<p>Tuck end as the default. A ribbon pull reads as more considered but is hand-finished and adds labor at volume; a magnetic closure pushes the cost toward rigid.</p>' },
-      { question: 'Can I get a window?', answer: '<p>Yes, filmed or as a plain aperture. A plain aperture keeps the box fully recyclable, which suits the kraft positioning.</p>' },
+      { question: 'Can I get a window?', answer: '<p>Windows can be filmed or a plain aperture. A plain aperture keeps the box fully recyclable, which suits the kraft positioning.</p>' },
       { question: 'What sizes are available?', answer: '<p>Cut to your contents. Send what goes in rather than a box size, including tissue or cards that add height.</p>' },
       { question: 'How many colors should I print?', answer: '<p>One or two on kraft. Pale tints and fine detail disappear on the brown substrate, so solid marks and high contrast hold up better than a full-color design.</p>' },
       { question: 'Are these strong enough for shipping?', answer: '<p>For light contents inside an outer carton, yes. Posted alone a folding gift box arrives with crushed corners.</p>' },
-      { question: 'Can one design cover several sizes?', answer: '<p>Yes, and sharing board, print and finish across two or three sizes is what makes a range look like a family.</p>' },
+      { question: 'Can one design cover several sizes?', answer: '<p>One design can span sizes, and sharing board, print and finish across two or three sizes is what makes a range look like a family.</p>' },
       { question: 'Should the interior be printed?', answer: '<p>On a gift box the lid is open for the whole moment that matters, so interior print or a colored lining often does more than the outside.</p>' },
-      { question: 'Are recycled boards available?', answer: '<p>Yes across the range, and they suit the positioning. Keeping the pack unlaminated preserves the recycling claim.</p>' },
+      { question: 'Are recycled boards available?', answer: '<p>Recycled board is available across the range, and it suits the positioning. Keeping the pack unlaminated preserves the recycling claim.</p>' },
+      { question: 'What sizes do kraft mug boxes come in?', answer: '<p>A standard 11 oz mug fits a box of roughly 5 × 4 × 4.5 inches; a 15 oz mug needs a little more height and width. We cut to your mug with the handle included, since the handle sets the width.</p>' },
+      { question: 'Can I get colored kraft gift boxes?', answer: '<p>Tinted and colored kraft stocks give a color without a print pass, and black kraft is available as well. Each stock is quoted at the same 100-box minimum.</p>' },
     ],
   },
 
@@ -408,6 +463,32 @@ export const giftSpecialtyContent: ProductContentMap = {
           'The hinge, the way the lid holds open, and the interior lining. Those are noticed in the moment the box is opened in front of someone; the outer print is noticed far less.',
         ],
       },
+      {
+        h2: 'Kraft jewelry box sizes by piece',
+        body: [
+          'Most jewelry ranges fit into four or five outer sizes. The figures below are the common market references; we cut yours to the piece and its insert, and a chain or a bangle usually decides the largest size in the family.',
+          'Rings need the smallest box and the firmest hold, which is why <a href="/product/kraft-ring-packaging-boxes/">kraft ring boxes</a> use a slotted insert rather than loose fill.',
+        ],
+        table: {
+          caption: 'Reference kraft jewelry box sizes',
+          head: ['Piece', 'Typical outer size', 'Usual insert'],
+          rows: [
+            ['Ring', '2 × 2 × 1.25 in', 'Slotted foam or flocked pad'],
+            ['Earrings or studs', '2.5 × 2.5 × 1 in', 'Pierced card or foam pad'],
+            ['Pendant or chain', '3.5 × 3.5 × 1 in', 'Foam pad with fixing points, or cotton fill'],
+            ['Bangle', '3.5 × 3.5 × 1.25 in', 'Cotton fill or a fitted ring'],
+            ['Bracelet, flat', '8 × 2 × 1 in', 'Cotton fill or a card with ties'],
+            ['Necklace, full length', '5.25 × 3.75 × 1 in', 'Card with chain notch, or cotton fill'],
+          ],
+        },
+      },
+      {
+        h2: 'Cotton-filled, foam or fitted: choosing the interior',
+        body: [
+          'The classic kraft jewelry box is a two-piece lid and base filled with a cotton pad, which suits mixed stock because any piece sits on it. A foam pad with slots holds rings and studs in a fixed position. A fitted insert is cut for one piece and presents it best, but only suits that piece.',
+          'Plain kraft boxes with a cotton pad are the usual wholesale start for makers and market sellers, and the outer can be stamped or foiled with a logo. Orders start at 100 boxes, the same terms as our <a href="/">custom kraft boxes</a>.',
+        ],
+      },
     ],
     link: {
       lead: 'For the fitment on its own, cut to a box you already buy, ',
@@ -421,11 +502,13 @@ export const giftSpecialtyContent: ProductContentMap = {
       { question: 'What do customers actually judge?', answer: '<p>The hinge, whether the lid stays open, and the interior lining. Those register in the moment the box is opened; the outer print registers far less.</p>' },
       { question: 'Rigid or folding?', answer: '<p>Rigid for anything opened in front of a customer. Folding suits volume gifting and stock movement where the box is not part of the presentation.</p>' },
       { question: 'What interior color works best?', answer: '<p>Whatever contrasts with the metal. A deep matt interior makes bright silver and white gold read clearly; a light interior loses the piece.</p>' },
-      { question: 'Can you supply boxes without inserts?', answer: '<p>Yes, and inserts without boxes. Many brands buy one and not the other, so we quote them separately or together.</p>' },
+      { question: 'Can you supply boxes without inserts?', answer: '<p>Boxes are supplied without inserts, and inserts without boxes. Many brands buy one and not the other, so we quote them separately or together.</p>' },
       { question: 'Are these suitable for posting?', answer: '<p>Inside a plain outer. A jewelry box posted alone arrives with scuffed corners and a label across the lid.</p>' },
-      { question: 'Can I add a logo?', answer: '<p>Yes, and on a small box a foil block or blind deboss usually reads better than print. The printable area is limited.</p>' },
+      { question: 'Can I add a logo?', answer: '<p>A logo is standard, and on a small box a foil block or blind deboss usually reads better than print. The printable area is limited.</p>' },
       { question: 'What sizes do you produce?', answer: '<p>Cut to the piece and its fitment. Send the piece or its dimensions including any chain or clasp.</p>' },
-      { question: 'Are recycled boards available?', answer: '<p>Yes for both the core and the wrap on rigid constructions, and for folding cartons throughout.</p>' },
+      { question: 'Are recycled boards available?', answer: '<p>Recycled board is available for both the core and the wrap on rigid constructions, and for folding cartons throughout.</p>' },
+      { question: 'What size is a standard kraft jewelry box?', answer: '<p>The most common size is about 3.5 × 3.5 × 1 inches, which holds a pendant, a bracelet or a pair of earrings on a cotton pad. Ring boxes are smaller, around 2 × 2 × 1.25 inches, and full-length necklaces need a longer format.</p>' },
+      { question: 'Do kraft jewelry boxes come with cotton inside?', answer: '<p>Cotton-filled interiors are available, along with slotted foam pads and fitted inserts. Cotton suits mixed stock; slotted foam holds rings and studs in place; a fitted insert presents one specific piece.</p>' },
     ],
   },
 
